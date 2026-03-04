@@ -1,0 +1,1 @@
+Trial 2 finished with value: 0.4330110549926758 and parameters: {'learning_rate': 1.2991294397363815e-05, 'weight_decay': 0.030357598332560902, 'num_train_epochs': 4, 'target_batch_size': 8}. Best is trial 2 with value: 0.4330110549926758.
